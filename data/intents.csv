@@ -1,0 +1,301 @@
+question,intent
+What is scheduled in Room 202?,ROOM_SCHEDULE
+What is scheduled in Room 103?,ROOM_SCHEDULE
+Show the BCA 1st Semester timetable.,CLASS_SCHEDULE
+Who teaches students in BCA 1st Semester?,FACULTY_BY_CLASS
+Where does BCA 3rd Semester have class?,ROOM_BY_CLASS
+What is Priya Sharma's schedule?,FACULTY_SCHEDULE
+Give me the timetable for BCA 3rd Semester.,CLASS_SCHEDULE
+What classes does Pooja Singh teach?,SUBJECTS_BY_FACULTY
+Who has Room 202 assigned?,ROOM_OCCUPANCY
+Is Lab 1 being used?,LAB_OCCUPANCY
+Who occupies Lab 2?,LAB_OCCUPANCY
+Which faculty members teach BCA 3rd Semester?,FACULTY_BY_CLASS
+What classes are scheduled for BCA 1st Semester?,CLASS_SCHEDULE
+Who teaches the Digital Electronics lecture?,FACULTY_BY_SUBJECT
+What is happening on Tuesday at 12:00 in Room 204?,GENERAL_TIMETABLE_SEARCH
+Who teaches Web Technology to BCA students?,FACULTY_BY_SUBJECT
+What classes does Neha Kulkarni teach?,FACULTY_SCHEDULE
+Show the class in Room 204.,CLASS_BY_ROOM
+What is the schedule of BCA 1st Semester?,CLASS_SCHEDULE
+What subject does BCA 1st Semester have?,SUBJECT_BY_CLASS
+Who teaches Java Programming in BCA 2nd Semester?,GENERAL_TIMETABLE_SEARCH
+Who occupies Room Lab 3?,ROOM_OCCUPANCY
+Who teaches Computer Fundamentals class?,FACULTY_BY_SUBJECT
+Who has Room 105 assigned?,ROOM_OCCUPANCY
+Which subjects are taught to BCA 1st Semester?,SUBJECT_BY_CLASS
+Which semester is using Room 102?,CLASS_BY_ROOM
+What subjects does Neha Kulkarni teach?,SUBJECTS_BY_FACULTY
+What subject does BCA 2nd Semester have?,SUBJECT_BY_CLASS
+What is Abhishek Mahajan's schedule?,FACULTY_SCHEDULE
+Show the subjects for BCA 1st Semester.,SUBJECT_BY_CLASS
+Who is the faculty for Mathematics?,FACULTY_BY_SUBJECT
+Abhishek Mahajan subjects?,SUBJECTS_BY_FACULTY
+Show all classes for BCA 3rd Semester.,CLASS_SCHEDULE
+Which faculty members teach BCA 1st Semester?,FACULTY_BY_CLASS
+Which subjects does Amit Deshmukh handle?,SUBJECTS_BY_FACULTY
+Is Lab 1 occupied?,LAB_OCCUPANCY
+Who occupies Lab 3?,LAB_OCCUPANCY
+Which faculty is using Lab 3?,LAB_OCCUPANCY
+Who teaches Computer Networks class?,FACULTY_BY_SUBJECT
+Who are the faculty members for BCA 3rd Semester?,FACULTY_BY_CLASS
+Who takes Data Structures Lab?,FACULTY_BY_SUBJECT
+What subjects are with Rahul Patil?,SUBJECTS_BY_FACULTY
+Who is assigned to BCA 2nd Semester?,FACULTY_BY_CLASS
+Who teaches the Java Programming Lab lecture?,FACULTY_BY_SUBJECT
+Who is using Room 203?,ROOM_OCCUPANCY
+What is the weekly schedule for Room 203?,ROOM_SCHEDULE
+What classes does Amit Deshmukh teach?,SUBJECTS_BY_FACULTY
+What classes are scheduled in Room 205?,ROOM_SCHEDULE
+Which papers does Amit Deshmukh teach?,SUBJECTS_BY_FACULTY
+Is Lab 3 being used?,LAB_OCCUPANCY
+What is BCA 2nd Semester's schedule?,CLASS_SCHEDULE
+Show all classes for BCA 2nd Semester.,CLASS_SCHEDULE
+Which faculty teaches BCA 1st Semester?,FACULTY_BY_CLASS
+Is Room 304 occupied?,ROOM_OCCUPANCY
+Where is BCA 2nd Semester scheduled?,ROOM_BY_CLASS
+Who takes the Digital Electronics period?,FACULTY_BY_SUBJECT
+Who is the faculty for Database Management System?,FACULTY_BY_SUBJECT
+Show Rohit Verma's weekly schedule.,FACULTY_SCHEDULE
+Show the subjects for BCA 3rd Semester.,SUBJECT_BY_CLASS
+Which subject is scheduled for BCA 2nd Semester?,SUBJECT_BY_CLASS
+Who handles BCA 3rd Semester?,FACULTY_BY_CLASS
+Where should BCA 2nd Semester students go?,ROOM_BY_CLASS
+What classes does Sneha Joshi teach?,FACULTY_SCHEDULE
+Which semester is using Room Lab 3?,CLASS_BY_ROOM
+Which classroom is allotted to BCA 2nd Semester?,ROOM_BY_CLASS
+Who occupies Lab 1?,LAB_OCCUPANCY
+What is scheduled in Room 201?,ROOM_SCHEDULE
+Is Room 201 occupied?,ROOM_OCCUPANCY
+Which class is assigned to Room 104?,CLASS_BY_ROOM
+What is scheduled in Room 302?,ROOM_SCHEDULE
+What subject does BCA 3rd Semester have?,SUBJECT_BY_CLASS
+Which lectures does Rohit Verma have?,FACULTY_SCHEDULE
+What class is currently using Lab 2?,LAB_OCCUPANCY
+Which class is assigned to Room 203?,CLASS_BY_ROOM
+Who teaches Programming in C in BCA 1st Semester?,GENERAL_TIMETABLE_SEARCH
+What classes does Pooja Singh teach?,FACULTY_SCHEDULE
+What is in Room 303 on Wednesday?,GENERAL_TIMETABLE_SEARCH
+Who is scheduled in Room 201?,ROOM_OCCUPANCY
+Which faculty members teach BCA 2nd Semester?,FACULTY_BY_CLASS
+Who teaches Java Programming Lab on Thursday?,GENERAL_TIMETABLE_SEARCH
+Rahul Patil subjects?,SUBJECTS_BY_FACULTY
+What is scheduled for Rohit Verma?,FACULTY_SCHEDULE
+Who is using Lab 2?,LAB_OCCUPANCY
+Who teaches the BCA 1st Semester class?,FACULTY_BY_CLASS
+Show the weekly schedule of BCA 1st Semester.,CLASS_SCHEDULE
+Which subject is scheduled for BCA 3rd Semester?,SUBJECT_BY_CLASS
+Is Room 102 occupied?,ROOM_OCCUPANCY
+Who is teaching in Room 303 on Wednesday?,GENERAL_TIMETABLE_SEARCH
+What room does BCA 1st Semester use?,ROOM_BY_CLASS
+What is BCA 1st Semester's schedule?,CLASS_SCHEDULE
+Who is responsible for Programming Lab?,FACULTY_BY_SUBJECT
+Show the room for BCA 2nd Semester.,ROOM_BY_CLASS
+What does Rohit Verma teach?,SUBJECTS_BY_FACULTY
+Show Priya Sharma's timetable.,FACULTY_SCHEDULE
+Show Rohit Verma's timetable.,FACULTY_SCHEDULE
+What classes does BCA 2nd Semester have?,SUBJECT_BY_CLASS
+Which faculty teaches Digital Electronics in BCA 3rd Semester?,GENERAL_TIMETABLE_SEARCH
+Which teachers are assigned to BCA 2nd Semester?,FACULTY_BY_CLASS
+Show the timetable for Sneha Joshi.,FACULTY_SCHEDULE
+Which batch is using Lab 3?,LAB_OCCUPANCY
+Show the weekly schedule of BCA 3rd Semester.,CLASS_SCHEDULE
+What is scheduled for Neha Kulkarni?,FACULTY_SCHEDULE
+Which room is BCA 3rd Semester using?,ROOM_BY_CLASS
+Which teachers are assigned to BCA 3rd Semester?,FACULTY_BY_CLASS
+Which lectures does Rahul Patil have?,FACULTY_SCHEDULE
+Which faculty teaches Computer Fundamentals in BCA 1st Semester?,GENERAL_TIMETABLE_SEARCH
+Where does BCA 1st Semester have class?,ROOM_BY_CLASS
+Show the weekly timetable for BCA 1st Semester.,CLASS_SCHEDULE
+Who takes the Software Engineering period?,FACULTY_BY_SUBJECT
+Which batch is in Room 204?,CLASS_BY_ROOM
+List the subjects taught by Neha Kulkarni.,SUBJECTS_BY_FACULTY
+What is the weekly schedule for Room 102?,ROOM_SCHEDULE
+Which class is in Lab 3?,LAB_OCCUPANCY
+Who teaches Digital Electronics on Friday?,GENERAL_TIMETABLE_SEARCH
+Who teaches Mathematics on Tuesday?,GENERAL_TIMETABLE_SEARCH
+Show Rahul Patil's weekly schedule.,FACULTY_SCHEDULE
+Which subjects does Rahul Patil take?,SUBJECTS_BY_FACULTY
+Which room is BCA 2nd Semester using?,ROOM_BY_CLASS
+Which batch is using Lab 2?,LAB_OCCUPANCY
+Show Priya Sharma's weekly schedule.,FACULTY_SCHEDULE
+Is Room Lab 2 being used?,ROOM_OCCUPANCY
+Who is using Lab 1?,LAB_OCCUPANCY
+Which classes are held in Room 203?,ROOM_SCHEDULE
+What are Abhishek Mahajan's teaching subjects?,SUBJECTS_BY_FACULTY
+Who occupies Room 205?,ROOM_OCCUPANCY
+Is Lab 3 occupied?,LAB_OCCUPANCY
+Which faculty teaches Database Management System?,FACULTY_BY_SUBJECT
+What is scheduled for BCA 2nd Semester on Friday?,GENERAL_TIMETABLE_SEARCH
+Which subjects does Abhishek Mahajan take?,SUBJECTS_BY_FACULTY
+Who teaches Java Programming Lab?,FACULTY_BY_SUBJECT
+Which subjects does Rahul Patil handle?,SUBJECTS_BY_FACULTY
+What is happening on Wednesday at 12:00 in Room 202?,GENERAL_TIMETABLE_SEARCH
+Which teachers are assigned to BCA 1st Semester?,FACULTY_BY_CLASS
+Where is Communication Skills scheduled on Wednesday?,GENERAL_TIMETABLE_SEARCH
+What classes does Rohit Verma teach?,SUBJECTS_BY_FACULTY
+What class uses Room 304?,CLASS_BY_ROOM
+Show Amit Deshmukh's weekly schedule.,FACULTY_SCHEDULE
+Which class is in Room 301?,CLASS_BY_ROOM
+Show the Room 302 timetable.,ROOM_SCHEDULE
+Which batch is in Room 105?,CLASS_BY_ROOM
+What room does BCA 2nd Semester use?,ROOM_BY_CLASS
+Show everything scheduled in Room 301.,ROOM_SCHEDULE
+Who has Room 204 assigned?,ROOM_OCCUPANCY
+Which subject is assigned to BCA 2nd Semester?,SUBJECT_BY_CLASS
+What subjects are with Rohit Verma?,SUBJECTS_BY_FACULTY
+Which faculty teaches Programming Lab?,FACULTY_BY_SUBJECT
+Which class is using Room 204 right now?,ROOM_OCCUPANCY
+Which class is assigned to Room 305?,CLASS_BY_ROOM
+Who teaches Database Management System on Tuesday?,GENERAL_TIMETABLE_SEARCH
+Which faculty teaches BCA 2nd Semester?,FACULTY_BY_CLASS
+Which classes are held in Room 103?,ROOM_SCHEDULE
+Which faculty is using Lab 2?,LAB_OCCUPANCY
+Who teaches Data Structures Lab?,FACULTY_BY_SUBJECT
+Show the room for BCA 3rd Semester.,ROOM_BY_CLASS
+Show the timetable for Pooja Singh.,FACULTY_SCHEDULE
+Show the schedule for Room 303.,ROOM_SCHEDULE
+Show the weekly timetable for BCA 2nd Semester.,CLASS_SCHEDULE
+Show the BCA 2nd Semester timetable.,CLASS_SCHEDULE
+What is scheduled for BCA 2nd Semester on Saturday?,GENERAL_TIMETABLE_SEARCH
+Who handles BCA 1st Semester?,FACULTY_BY_CLASS
+Who is scheduled in Room Lab 3?,ROOM_OCCUPANCY
+Which faculty is using Room 301?,ROOM_OCCUPANCY
+What is in Room Lab 1 on Thursday?,GENERAL_TIMETABLE_SEARCH
+Who teaches students in BCA 2nd Semester?,FACULTY_BY_CLASS
+Which classroom is allotted to BCA 1st Semester?,ROOM_BY_CLASS
+Which papers does Rahul Patil teach?,SUBJECTS_BY_FACULTY
+What is scheduled for Amit Deshmukh?,FACULTY_SCHEDULE
+Give me the timetable for BCA 2nd Semester.,CLASS_SCHEDULE
+What classes are scheduled for BCA 3rd Semester?,CLASS_SCHEDULE
+Show Pooja Singh's timetable.,FACULTY_SCHEDULE
+Which faculty teaches Mathematics?,FACULTY_BY_SUBJECT
+Who teaches BCA 3rd Semester?,FACULTY_BY_CLASS
+Who is responsible for Data Structures?,FACULTY_BY_SUBJECT
+Show the subjects for BCA 2nd Semester.,SUBJECT_BY_CLASS
+What classes does BCA 1st Semester have?,SUBJECT_BY_CLASS
+Who are the faculty members for BCA 1st Semester?,FACULTY_BY_CLASS
+Where is Computer Networks scheduled on Saturday?,GENERAL_TIMETABLE_SEARCH
+Which faculty is using Room 102?,ROOM_OCCUPANCY
+What is scheduled for BCA 1st Semester?,SUBJECT_BY_CLASS
+Which batch is in Room Lab 1?,CLASS_BY_ROOM
+What is Amit Deshmukh's schedule?,FACULTY_SCHEDULE
+Which faculty teaches Data Structures in BCA 1st Semester?,GENERAL_TIMETABLE_SEARCH
+Who is scheduled in Room Lab 2?,ROOM_OCCUPANCY
+What is the schedule of BCA 2nd Semester?,CLASS_SCHEDULE
+What is the schedule of BCA 3rd Semester?,CLASS_SCHEDULE
+Show the timetable for Rahul Patil.,FACULTY_SCHEDULE
+Give me Amit Deshmukh's teaching schedule.,FACULTY_SCHEDULE
+Who is teaching in Room 103 on Saturday?,GENERAL_TIMETABLE_SEARCH
+Which class is in Lab 2?,LAB_OCCUPANCY
+Which subjects are taught to BCA 2nd Semester?,SUBJECT_BY_CLASS
+Which subject is assigned to BCA 1st Semester?,SUBJECT_BY_CLASS
+Where is Data Structures Lab scheduled on Friday?,GENERAL_TIMETABLE_SEARCH
+What is scheduled in Room 303?,CLASS_BY_ROOM
+Who takes Java Programming?,FACULTY_BY_SUBJECT
+Who teaches Java Programming class?,FACULTY_BY_SUBJECT
+Who takes Java Programming Lab?,FACULTY_BY_SUBJECT
+What classes does Amit Deshmukh teach?,FACULTY_SCHEDULE
+Who teaches Python Programming in BCA 3rd Semester?,GENERAL_TIMETABLE_SEARCH
+What class uses Room 101?,CLASS_BY_ROOM
+What classes are scheduled in Room 305?,ROOM_SCHEDULE
+Which room is assigned to BCA 3rd Semester?,ROOM_BY_CLASS
+Which semester is using Room 201?,CLASS_BY_ROOM
+What subject is BCA 3rd Semester studying?,SUBJECT_BY_CLASS
+Which classroom is allotted to BCA 3rd Semester?,ROOM_BY_CLASS
+Who teaches Java Programming Lab in BCA 1st Semester?,GENERAL_TIMETABLE_SEARCH
+Which faculty is using Lab 1?,LAB_OCCUPANCY
+Is Room 104 being used?,ROOM_OCCUPANCY
+Who is currently in Room 202?,ROOM_OCCUPANCY
+Show the class in Room Lab 3.,CLASS_BY_ROOM
+What classes are scheduled in Room Lab 1?,ROOM_SCHEDULE
+Show everything scheduled in Room 201.,ROOM_SCHEDULE
+Which faculty teaches Web Technology in BCA 1st Semester?,GENERAL_TIMETABLE_SEARCH
+Is Room 205 occupied?,ROOM_OCCUPANCY
+What does Pooja Singh teach?,SUBJECTS_BY_FACULTY
+Who is scheduled in Room 101?,ROOM_OCCUPANCY
+Which room is Computer Fundamentals in on Thursday?,GENERAL_TIMETABLE_SEARCH
+Who is currently in Room Lab 2?,ROOM_OCCUPANCY
+Who teaches the Data Structures lecture?,FACULTY_BY_SUBJECT
+What classes are scheduled in Room 303?,ROOM_SCHEDULE
+What is scheduled for Abhishek Mahajan?,FACULTY_SCHEDULE
+Which faculty member handles Web Technology?,FACULTY_BY_SUBJECT
+Who handles BCA 2nd Semester?,FACULTY_BY_CLASS
+Show the schedule for Room Lab 3.,ROOM_SCHEDULE
+Which room is Programming in C in on Saturday?,GENERAL_TIMETABLE_SEARCH
+What is happening on Tuesday at 09:00 in Room 101?,GENERAL_TIMETABLE_SEARCH
+Pooja Singh subjects?,SUBJECTS_BY_FACULTY
+Show the room for BCA 1st Semester.,ROOM_BY_CLASS
+Who is teaching in Room 204 on Saturday?,GENERAL_TIMETABLE_SEARCH
+Which class is using Room Lab 3 right now?,ROOM_OCCUPANCY
+What is the weekly schedule for Room 301?,ROOM_SCHEDULE
+Who has Room Lab 3 assigned?,ROOM_OCCUPANCY
+Show the BCA 3rd Semester timetable.,CLASS_SCHEDULE
+Which batch is in Room 104?,CLASS_BY_ROOM
+Who is teaching in Room Lab 3 on Wednesday?,GENERAL_TIMETABLE_SEARCH
+What is scheduled for BCA 2nd Semester?,SUBJECT_BY_CLASS
+Which faculty teaches Python Programming in BCA 2nd Semester?,GENERAL_TIMETABLE_SEARCH
+Is Room 302 occupied?,ROOM_OCCUPANCY
+What is scheduled in Room Lab 3?,CLASS_BY_ROOM
+What class is currently using Lab 1?,LAB_OCCUPANCY
+Which lectures does Abhishek Mahajan have?,FACULTY_SCHEDULE
+Which faculty member handles Communication Skills?,FACULTY_BY_SUBJECT
+What is scheduled for BCA 3rd Semester?,SUBJECT_BY_CLASS
+What is scheduled for Priya Sharma?,FACULTY_SCHEDULE
+Who teaches Mathematics on Monday?,GENERAL_TIMETABLE_SEARCH
+Who handles Data Structures?,FACULTY_BY_SUBJECT
+Show Neha Kulkarni's timetable.,FACULTY_SCHEDULE
+Where should BCA 1st Semester students go?,ROOM_BY_CLASS
+Which subjects are assigned to Rohit Verma?,SUBJECTS_BY_FACULTY
+What class uses Room 303?,CLASS_BY_ROOM
+Which batch is in Room 201?,CLASS_BY_ROOM
+Who teaches Software Engineering to BCA students?,FACULTY_BY_SUBJECT
+Show everything scheduled in Room 203.,ROOM_SCHEDULE
+Where should BCA 3rd Semester students go?,ROOM_BY_CLASS
+List the subjects taught by Rahul Patil.,SUBJECTS_BY_FACULTY
+What is the weekly schedule for Room 101?,ROOM_SCHEDULE
+Show the timetable for Abhishek Mahajan.,FACULTY_SCHEDULE
+Which papers does Neha Kulkarni teach?,SUBJECTS_BY_FACULTY
+Who is responsible for Digital Electronics?,FACULTY_BY_SUBJECT
+Is Room Lab 3 being used?,ROOM_OCCUPANCY
+Which room is assigned to BCA 2nd Semester?,ROOM_BY_CLASS
+Which subject is assigned to BCA 3rd Semester?,SUBJECT_BY_CLASS
+What class is currently using Lab 3?,LAB_OCCUPANCY
+Show the class in Room 103.,CLASS_BY_ROOM
+List the subjects taught by Priya Sharma.,SUBJECTS_BY_FACULTY
+Who teaches Programming Lab on Wednesday?,GENERAL_TIMETABLE_SEARCH
+Which lectures does Pooja Singh have?,FACULTY_SCHEDULE
+Show Sneha Joshi's timetable.,FACULTY_SCHEDULE
+Which faculty is using Room 105?,ROOM_OCCUPANCY
+What is Rohit Verma's schedule?,FACULTY_SCHEDULE
+Give me the Room 103 timetable.,ROOM_SCHEDULE
+Give me Pooja Singh's teaching schedule.,FACULTY_SCHEDULE
+Who is scheduled in Room 205?,ROOM_OCCUPANCY
+Give me the Room Lab 2 timetable.,ROOM_SCHEDULE
+Show the schedule for Room 204.,ROOM_SCHEDULE
+Is Room 205 being used?,ROOM_OCCUPANCY
+What class is currently using Room 105?,CLASS_BY_ROOM
+Show the subjects taught by Rahul Patil.,SUBJECTS_BY_FACULTY
+Who teaches Computer Networks on Tuesday?,GENERAL_TIMETABLE_SEARCH
+What classes are scheduled for BCA 2nd Semester?,CLASS_SCHEDULE
+List the subjects taught by Abhishek Mahajan.,SUBJECTS_BY_FACULTY
+Who takes Data Structures?,FACULTY_BY_SUBJECT
+What is in Room 301 on Saturday?,GENERAL_TIMETABLE_SEARCH
+Show the timetable for Priya Sharma.,FACULTY_SCHEDULE
+Who occupies Room 102?,ROOM_OCCUPANCY
+Show the schedule for Room 105.,ROOM_SCHEDULE
+What subjects does Rohit Verma teach?,SUBJECTS_BY_FACULTY
+Who is assigned to BCA 1st Semester?,FACULTY_BY_CLASS
+Who teaches Programming in C?,FACULTY_BY_SUBJECT
+Who teaches BCA 2nd Semester?,FACULTY_BY_CLASS
+Which faculty member handles Mathematics?,FACULTY_BY_SUBJECT
+What subject is BCA 2nd Semester studying?,SUBJECT_BY_CLASS
+What room does BCA 3rd Semester use?,ROOM_BY_CLASS
+Where is Python Programming scheduled on Tuesday?,GENERAL_TIMETABLE_SEARCH
+Show the subjects taught by Sneha Joshi.,SUBJECTS_BY_FACULTY
+What does Abhishek Mahajan teach?,SUBJECTS_BY_FACULTY
+Which faculty is using Room 204?,ROOM_OCCUPANCY
+Who teaches the Database Management System lecture?,FACULTY_BY_SUBJECT
+Who has Room 304 assigned?,ROOM_OCCUPANCY
+Which faculty member handles Data Structures Lab?,FACULTY_BY_SUBJECT
+Which semester is using Room 205?,CLASS_BY_ROOM

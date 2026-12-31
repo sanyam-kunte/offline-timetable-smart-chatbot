@@ -1,0 +1,203 @@
+question,original_intent,status,reason
+Who handles the photography workshop?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who teaches Python in the weekend training?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who conducts the photography session?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who takes the digital marketing workshop?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who is the instructor for graphic design?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What sessions does Rahul conduct?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which workshops are handled by Priya?,SUBJECTS_BY_FACULTY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What topics does Amit teach?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What programs does Neha conduct?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which training sessions are assigned to Arjun?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who is assigned to the morning photography class?,FACULTY_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who conducts the advanced editing class?,FACULTY_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who handles the beginner coding batch?,FACULTY_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which instructor is assigned to the evening workshop?,FACULTY_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who teaches the premium training group?,FACULTY_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who is using Meeting Room 101?,ROOM_OCCUPANCY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who occupies Conference Room 204?,ROOM_OCCUPANCY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who is currently assigned to Room 12?,ROOM_OCCUPANCY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who has Room 305 booked?,ROOM_OCCUPANCY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which team is occupying the main conference room?,ROOM_OCCUPANCY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who is using Studio Lab 1?,LAB_OCCUPANCY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which team is working in the testing lab?,LAB_OCCUPANCY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who has occupied Research Lab 2?,LAB_OCCUPANCY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who is assigned to Computer Lab 3?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which team is in Conference Room 204?,CLASS_BY_ROOM,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What session is happening in Meeting Room 101?,CLASS_BY_ROOM,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which workshop is scheduled in Room 305?,CLASS_BY_ROOM,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which event is taking place in the main hall room?,CLASS_BY_ROOM,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which room is the photography workshop using?,ROOM_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Where is the digital marketing session being held?,ROOM_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which room is assigned to the evening training group?,ROOM_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Where is the product design workshop happening?,ROOM_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which room is the beginner coding batch using?,ROOM_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What session is running at 11 AM for the photography group?,SUBJECT_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What topic is being covered by the coding workshop at 2 PM?,SUBJECT_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What workshop is the design team attending at 3 PM?,SUBJECT_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What training is happening for the evening group at 6 PM?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show Rahul's complete schedule.,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Give me Priya's timetable for the day.,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is Amit's schedule on Friday?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show the morning training group's timetable.,CLASS_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Give me the full schedule for the advanced workshop group.,CLASS_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Show everything scheduled in Conference Room 101.,ROOM_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Give me the timetable for Studio Room 3.,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is happening on Monday at 11 AM in Room 204?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which workshop is Rahul conducting on Friday at 2 PM?,GENERAL_TIMETABLE_SEARCH,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What is scheduled for the photography group in Room 305 on Wednesday morning?,GENERAL_TIMETABLE_SEARCH,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which professor teaches Data Structures to our B.Sc AI class?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who is taking PL/SQL for our fourth semester?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which lecturer has Integral Calculus this semester?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who is assigned to Vector Analysis?,FACULTY_BY_SUBJECT,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What other subjects does our Data Structures professor teach?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which papers does our PL/SQL teacher handle?,SUBJECTS_BY_FACULTY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What subjects are with the faculty who takes Vector Analysis?,SUBJECTS_BY_FACULTY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which subjects does our Communication Systems professor teach?,SUBJECTS_BY_FACULTY,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who are the teachers for B.Sc AI fourth semester?,FACULTY_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which faculty is assigned to our B.Sc AI batch?,FACULTY_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Who teaches the subjects in our second year AI class?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Can I see the faculty list for our AI batch?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who is in Room 204 during second period?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is Room 105 being used for a class right now?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which batch is sitting in Room 301?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What class is going on in Room 202?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which batch has practical in the computer lab now?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is Lab 3 occupied in the third period?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who has the practical in Lab 2 today?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is scheduled inside Lab 4 right now?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which batch has Room 204 today?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What class has been given Room 105?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What batch is using Room 202?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which class is scheduled in Room 301?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which room do we have for our next B.Sc AI lecture?,ROOM_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Where is our fourth semester class today?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which classroom is allotted to our B.Sc AI batch?,ROOM_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Where should we go for the Vector Analysis period?,ROOM_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What do we have in our next period?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which paper is scheduled for our batch today?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is our first subject on Wednesday?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subject comes after the lunch break?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+When does our Data Structures professor have classes?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What does the weekly timetable look like for our PL/SQL teacher?,FACULTY_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+On which days does our Vector Analysis teacher teach?,FACULTY_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What are the lecture timings of our Communication Systems teacher?,FACULTY_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Can you show our B.Sc AI timetable for Monday?,CLASS_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What is the complete timetable for fourth semester?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which lectures do we have on Thursday?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is our batch timetable for this week?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which classes are using Room 204 today?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+At what times is Room 105 occupied?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What classes are planned in Room 301 today?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which periods are scheduled in Room 202?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who teaches our B.Sc AI class in the second period on Monday?,FACULTY_BY_CLASS,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Where is our PL/SQL class on Wednesday and who takes it?,GENERAL_TIMETABLE_SEARCH,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+What subject do we have in third period and which room is it in?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which teacher and room are assigned to our last lecture today?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Where is our first lecture tomorrow and who teaches it?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who takes our class after lunch on Thursday?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who teaches Python?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is the timing of the Java lecture?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+How many lectures are there today?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is today's lecture schedule?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subjects does Abhishek Sir teach?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Can you list the subjects handled by Abhishek Sir?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who teaches the BCA class?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty members are assigned to BCA class?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which lab is being used for the python practical?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subject is scheduled for the BCA class?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which lab is assigned to BCA for Python?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty member teaches Python?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is Abhishek Sir’s faculty schedule?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What class is currently scheduled in BCA Lab?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which class is currently in room number 202?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which room is being used by the BCA class?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What class is assigned to room number 201?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+How many teachers teach Java?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+How many subjects does Abhishek Sir teach?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which lab is free for Java practical,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who has the lecture in room number 205?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Do we have any lectures today?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Where does BCA class have its lecture?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which room has been assigned to BCA class ?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who’s teaching the first class on Monday?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+"In Room 15, which class schedule?",ROOM_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Which class is assigned to Room 304?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What room is BCA scheduled in?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show me today's timetable.,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What subject is BCA studying in this period?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+How many lectures has Abhishek Sir been assigned?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty member teaches the Python lecture?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+hich subject is scheduled for BCA on Monday?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What subject does BCA have today?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is the room empty for the Java lecture?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is any room free for the Java lecture?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Are the DBMS and Python lectures scheduled in the same room?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty member is taking a lecture in Room 2?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is Abhishek Sir already taking a Java class in this room?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is any room empty during the Java lecture?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Has the lecture been rescheduled today?,GENERAL_TIMETABLE_SEARCH,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is the timetable for BCA class?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Can you show me the schedule of BCA class?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What subject do we have in Room 12 today?,ROOM_SCHEDULE,REMOVED_UNSUPPORTED,References entities/events not present in timetable.csv; excluded to preserve database-grounded answers.
+Can you show me the timetable for room number 206?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is scheduled in room Number 202 today?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is Abhishek Sir's teaching schedule for today?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty member is responsible for the BCA class?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which lectures does Abhishek Sir have throughout the day?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Do the same faculty members teach Python and Java?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who teaches AI?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty member handles Python?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who takes DBMS?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty teaches Computer Networks?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who is responsible for teaching Python Programming?,FACULTY_BY_SUBJECT,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What subjects does Abhishek teach?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subjects does Priya handle?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subjects does Abhishek handle?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subjects does Sneha teach?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What subjects does Amit take?,SUBJECTS_BY_FACULTY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who teaches BCA 3rd Semester?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty handles BCA 2nd Semester?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who teaches BCA 1st Semester?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty is assigned to BCA 3rd Year?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who is responsible for teaching BCA 2nd Year?,FACULTY_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who is using Room 204?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is Room 101 occupied?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which class is assigned to Room 205?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is Room 302 currently available?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who is currently occupying Room 103?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Who is using Lab 1?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which class is in Lab 2?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Is Lab 3 occupied?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which faculty is using Lab 1?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which class is currently using Lab 3?,LAB_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which class is in Room 204?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What class uses Room 101?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which class is assigned to Room 202?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What class is scheduled in Room 105?,CLASS_BY_ROOM,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which class is currently using Room 301?,ROOM_OCCUPANCY,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which room is BCA 3 using?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Where does BCA 1 have class?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which room is assigned to BCA 2?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Where is BCA 3rd Semester scheduled?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which room does BCA 2nd Year use?,ROOM_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What subject is BCA 3 studying?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subject is scheduled for BCA 3?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What subjects does BCA 2 have?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subjects are taught to BCA 1?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What subject is assigned to BCA 2nd Year?,SUBJECT_BY_CLASS,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show Abhishek's timetable.,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is Priya's schedule?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What classes does Rahul teach today?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which subjects are in Sneha's schedule?,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show the weekly timetable for Amit.,FACULTY_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show the BCA 3 timetable.,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is the schedule of BCA 1?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is the timetable for BCA 2?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show the weekly schedule of BCA 3rd Semester.,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which classes are scheduled for BCA 2nd Year?,CLASS_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show the Room 101 timetable.,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What is scheduled in Room 204?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+What classes are scheduled in Room 102?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Show the weekly schedule for Room 205.,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.
+Which classes are held in Room 301?,ROOM_SCHEDULE,RETAINED_OR_REWRITTEN,Question is compatible with the timetable domain.

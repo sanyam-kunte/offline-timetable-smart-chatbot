@@ -1,0 +1,426 @@
+{
+  "faculty": {
+    "Abhishek Mahajan": [
+      "abhishek",
+      "mahajan",
+      "abhishek mahajan",
+      "abhishek sir",
+      "abhishek maam",
+      "abhishek ma'am",
+      "abhishek teacher",
+      "abhishek faculty",
+      "mahajan sir",
+      "mahajan maam",
+      "mahajan ma'am",
+      "mahajan teacher",
+      "mahajan faculty"
+    ],
+    "Amit Deshmukh": [
+      "amit",
+      "deshmukh",
+      "amit deshmukh",
+      "amit sir",
+      "amit maam",
+      "amit ma'am",
+      "amit teacher",
+      "amit faculty",
+      "deshmukh sir",
+      "deshmukh maam",
+      "deshmukh ma'am",
+      "deshmukh teacher",
+      "deshmukh faculty"
+    ],
+    "Neha Kulkarni": [
+      "neha",
+      "kulkarni",
+      "neha kulkarni",
+      "neha sir",
+      "neha maam",
+      "neha ma'am",
+      "neha teacher",
+      "neha faculty",
+      "kulkarni sir",
+      "kulkarni maam",
+      "kulkarni ma'am",
+      "kulkarni teacher",
+      "kulkarni faculty"
+    ],
+    "Pooja Singh": [
+      "pooja",
+      "singh",
+      "pooja singh",
+      "pooja sir",
+      "pooja maam",
+      "pooja ma'am",
+      "pooja teacher",
+      "pooja faculty",
+      "singh sir",
+      "singh maam",
+      "singh ma'am",
+      "singh teacher",
+      "singh faculty"
+    ],
+    "Priya Sharma": [
+      "priya",
+      "sharma",
+      "priya sharma",
+      "priya sir",
+      "priya maam",
+      "priya ma'am",
+      "priya teacher",
+      "priya faculty",
+      "sharma sir",
+      "sharma maam",
+      "sharma ma'am",
+      "sharma teacher",
+      "sharma faculty"
+    ],
+    "Rahul Patil": [
+      "rahul",
+      "patil",
+      "rahul patil",
+      "rahul sir",
+      "rahul maam",
+      "rahul ma'am",
+      "rahul teacher",
+      "rahul faculty",
+      "patil sir",
+      "patil maam",
+      "patil ma'am",
+      "patil teacher",
+      "patil faculty"
+    ],
+    "Rohit Verma": [
+      "rohit",
+      "verma",
+      "rohit verma",
+      "rohit sir",
+      "rohit maam",
+      "rohit ma'am",
+      "rohit teacher",
+      "rohit faculty",
+      "verma sir",
+      "verma maam",
+      "verma ma'am",
+      "verma teacher",
+      "verma faculty"
+    ],
+    "Sneha Joshi": [
+      "sneha",
+      "joshi",
+      "sneha joshi",
+      "sneha sir",
+      "sneha maam",
+      "sneha ma'am",
+      "sneha teacher",
+      "sneha faculty",
+      "joshi sir",
+      "joshi maam",
+      "joshi ma'am",
+      "joshi teacher",
+      "joshi faculty"
+    ]
+  },
+  "subject": {
+    "Programming in C": [
+      "c",
+      "c programming",
+      "programming c",
+      "c language",
+      "c subject",
+      "c class",
+      "c lecture",
+      "c course",
+      "c practical",
+      "c lab"
+    ],
+    "Computer Fundamentals": [
+      "computer fundamentals",
+      "computer basics",
+      "fundamentals of computers",
+      "computer foundation"
+    ],
+    "Mathematics": [
+      "math",
+      "maths",
+      "mathematics"
+    ],
+    "Digital Electronics": [
+      "digital",
+      "electronics",
+      "digital electronics"
+    ],
+    "Communication Skills": [
+      "communication",
+      "communication skills",
+      "english"
+    ],
+    "Programming Lab": [
+      "programming lab",
+      "programming practical",
+      "coding lab"
+    ],
+    "Data Structures": [
+      "ds",
+      "data structure",
+      "data structures"
+    ],
+    "Database Management System": [
+      "dbms",
+      "database",
+      "database management",
+      "database management system"
+    ],
+    "Web Technology": [
+      "web tech",
+      "web technology",
+      "web development",
+      "web programming"
+    ],
+    "Operating System": [
+      "os",
+      "operating system",
+      "operating systems"
+    ],
+    "Python Programming": [
+      "python",
+      "python programming",
+      "python class",
+      "python coding"
+    ],
+    "Data Structures Lab": [
+      "ds lab",
+      "data structures lab",
+      "data structure practical"
+    ],
+    "Java Programming": [
+      "java",
+      "core java",
+      "java programming",
+      "java class",
+      "java coding"
+    ],
+    "Computer Networks": [
+      "cn",
+      "computer network",
+      "computer networks",
+      "networking"
+    ],
+    "Software Engineering": [
+      "se",
+      "software engineering",
+      "software engg"
+    ],
+    "Java Programming Lab": [
+      "java lab",
+      "java programming lab",
+      "java practical",
+      "java coding lab"
+    ]
+  },
+  "semester": {
+    "BCA 1st Semester": [
+      "bca 1",
+      "bca 1st",
+      "bca first",
+      "bca first semester",
+      "bca 1st semester"
+    ],
+    "BCA 2nd Semester": [
+      "bca 2",
+      "bca 2nd",
+      "bca second",
+      "bca second semester",
+      "bca 2nd semester"
+    ],
+    "BCA 3rd Semester": [
+      "bca 3",
+      "bca 3rd",
+      "bca third",
+      "bca third semester",
+      "bca 3rd semester"
+    ]
+  },
+  "section": {
+    "A": [
+      "a",
+      "section a",
+      "division a"
+    ],
+    "B": [
+      "b",
+      "section b",
+      "division b"
+    ]
+  },
+  "day": {
+    "Monday": [
+      "monday"
+    ],
+    "Tuesday": [
+      "tuesday"
+    ],
+    "Wednesday": [
+      "wednesday"
+    ],
+    "Thursday": [
+      "thursday"
+    ],
+    "Friday": [
+      "friday"
+    ],
+    "Saturday": [
+      "saturday"
+    ]
+  },
+  "room": {
+    "101": [
+      "101",
+      "room 101"
+    ],
+    "102": [
+      "102",
+      "room 102"
+    ],
+    "103": [
+      "103",
+      "room 103"
+    ],
+    "104": [
+      "104",
+      "room 104"
+    ],
+    "105": [
+      "105",
+      "room 105"
+    ],
+    "Lab 1": [
+      "Lab 1",
+      "room Lab 1"
+    ],
+    "201": [
+      "201",
+      "room 201"
+    ],
+    "202": [
+      "202",
+      "room 202"
+    ],
+    "203": [
+      "203",
+      "room 203"
+    ],
+    "204": [
+      "204",
+      "room 204"
+    ],
+    "205": [
+      "205",
+      "room 205"
+    ],
+    "Lab 2": [
+      "Lab 2",
+      "room Lab 2"
+    ],
+    "301": [
+      "301",
+      "room 301"
+    ],
+    "302": [
+      "302",
+      "room 302"
+    ],
+    "303": [
+      "303",
+      "room 303"
+    ],
+    "304": [
+      "304",
+      "room 304"
+    ],
+    "305": [
+      "305",
+      "room 305"
+    ],
+    "Lab 3": [
+      "Lab 3",
+      "room Lab 3"
+    ]
+  },
+  "lab": {
+    "Lab 1": [
+      "Lab 1",
+      "lab 1",
+      "lab 1"
+    ],
+    "Lab 2": [
+      "Lab 2",
+      "lab 2",
+      "lab 2"
+    ],
+    "Lab 3": [
+      "Lab 3",
+      "lab 3",
+      "lab 3"
+    ]
+  },
+  "synonyms": {
+    "teach": [
+      "teach",
+      "teaches",
+      "teaching",
+      "taught",
+      "handles",
+      "handle",
+      "takes",
+      "take",
+      "conducts",
+      "conduct",
+      "instructs",
+      "instructs"
+    ],
+    "occupancy": [
+      "occupied",
+      "occupies",
+      "using",
+      "used",
+      "assigned",
+      "allotted",
+      "booked",
+      "in use",
+      "engaged",
+      "reserved",
+      "taken",
+      "utilized"
+    ],
+    "schedule": [
+      "timetable",
+      "time table",
+      "schedule",
+      "routine",
+      "class schedule",
+      "class timetable",
+      "weekly schedule",
+      "daily schedule",
+      "period schedule"
+    ],
+    "class": [
+      "class",
+      "semester",
+      "section",
+      "batch",
+      "division"
+    ],
+    "room": [
+      "room",
+      "classroom",
+      "lecture room"
+    ],
+    "lab": [
+      "lab",
+      "laboratory",
+      "computer lab",
+      "practical lab"
+    ]
+  }
+}
